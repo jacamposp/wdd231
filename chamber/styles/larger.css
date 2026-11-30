@@ -70,3 +70,46 @@
     }
   }
 }
+
+/*************** DISCOVER - MEDIUM (641px - 1024px) ****************/
+
+@media only screen and (min-width: 641px) {
+  main {
+    .discover-grid {
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-areas:
+        'card1 card1'
+        'card2 card3'
+        'card4 card4'
+        'card5 card6'
+        'card7 card8';
+    }
+
+    /* Hover effect (not applied on mobile) */
+    .discover-card img {
+      transition:
+        transform 0.4s ease,
+        filter 0.4s ease;
+    }
+
+    .discover-card img:hover {
+      transform: scale(1.08);
+      filter: saturate(1.4) brightness(1.05);
+    }
+  }
+}
+
+/*************** DISCOVER - LARGE (1025px+) ****************/
+
+@media only screen and (min-width: 1025px) {
+  main {
+    .discover-grid {
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-areas:
+        'card1 card1 card2'
+        'card3 card4 card2'
+        'card5 card6 card6'
+        'card7 card7 card8';
+    }
+  }
+}

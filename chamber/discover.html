@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Discover | Heredia Chamber of Commerce</title>
+
+    <!-- Open Graph (Facebook) -->
+    <meta property="og:title" content="Discover | Heredia Chamber of Commerce" />
+    <meta
+      property="og:description"
+      content="Discover the places that make Heredia, Costa Rica a great place to live, visit and do business." />
+    <meta property="og:image" content="https://jacamposp.github.io/wdd231/chamber/images/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:url" content="https://jacamposp.github.io/wdd231/chamber/discover.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Heredia Chamber of Commerce" />
+    <meta
+      name="description"
+      content="Discover the places that make Heredia, Costa Rica a great place to live, visit and do business." />
+
+    <meta name="author" content="Yoel Campos" />
+
+    <link rel="icon" href="images/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles/normalize.css" />
+    <link rel="stylesheet" href="styles/small.css" />
+    <link rel="stylesheet" href="styles/larger.css" />
+
+    <script type="module" src="scripts/discover.js"></script>
+    <script src="scripts/date.js" defer></script>
+    <script src="scripts/navigation.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <img src="images/logo.webp" alt="Chamber of commerce Heredia logo" width="24" height="16" />
+      <span>Heredia Chamber of commerce</span>
+      <button id="ham-btn" class="hamburger" aria-label="Toggle navigation" aria-expanded="false"></button>
+    </header>
+    <nav id="nav-bar" class="navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="directory.html">Directory</a></li>
+        <li><a href="join.html">Join</a></li>
+        <li class="current"><a href="discover.html" aria-current="page">Discover</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <h1>Discover Heredia</h1>
+
+      <aside id="visit-message" class="visit-message" aria-live="polite" hidden>
+        <p id="visit-text"></p>
+        <button type="button" id="close-visit" class="close-visit" aria-label="Close message">&times;</button>
+      </aside>
+
+      <div id="discover-grid" class="discover-grid"></div>
+    </main>
+    <footer>
+      <div class="footer-info">
+        <p><strong>Heredia Chamber of Commerce</strong></p>
+        <p>Av 23b, La favorita Sur</p>
+        <p>Heredia, Costa Rica</p>
+        <a href="mailto:info@hcoc.com">info@hcoc.com</a>
+        <a href="tel:+50688888888">8888-8888</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/joel.campos.739326" target="_blank" rel="noopener"
+          ><img src="images/facebook.svg" alt="facebook" width="28" height="28"
+        /></a>
+        <a href="https://www.linkedin.com/in/joelcamposp/" target="_blank" rel="noopener"
+          ><img src="images/linkedin.svg" alt="linkedin" width="28" height="28"
+        /></a>
+        <a href="https://twitter.com/joelcamposp" target="_blank" rel="noopener"
+          ><img src="images/twitter.svg" alt="twitter" width="28" height="28"
+        /></a>
+      </div>
+      <div class="footer-course">
+        <p>WDD231 Class Project</p>
+        <p>Joel Campos</p>
+        <p>&copy; <span id="currentyear"></span> Heredia Chamber of Commerce</p>
+        <p id="lastModified"></p>
+      </div>
+    </footer>
+  </body>
+</html>
