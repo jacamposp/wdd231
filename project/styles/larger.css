@@ -74,6 +74,10 @@
     align-items: center;
   }
 
+  #recipe-of-day {
+    min-height: 21.25rem;
+  }
+
   .featured img {
     height: 100%;
     aspect-ratio: 4 / 3;
