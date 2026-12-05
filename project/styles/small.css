@@ -169,7 +169,8 @@ main {
   margin: 0 auto;
 }
 
-main > section {
+main > section,
+.page-intro {
   padding: var(--space);
 }
 

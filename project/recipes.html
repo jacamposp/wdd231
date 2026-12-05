@@ -1,42 +1,43 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Browse Recipes | Sabor</title>
     <meta
       name="description"
-      content="Browse Costa Rican and international recipes. Filter by category or origin, view ingredients and instructions, and save your favorites." />
-    <meta name="author" content="Yoel Alberto Campos Porras" />
+      content="Browse Costa Rican and international recipes. Filter by category or origin, view ingredients and instructions, and save your favorites.">
+    <meta name="author" content="Yoel Alberto Campos Porras">
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Browse Recipes | Sabor" />
+    <meta property="og:title" content="Browse Recipes | Sabor">
     <meta
       property="og:description"
-      content="Filter Costa Rican and world recipes by category and save the ones you love." />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://jacamposp.github.io/wdd231/project/recipes.html" />
-    <meta property="og:image" content="https://jacamposp.github.io/wdd231/project/images/og-sabor.jpg" />
-    <meta property="og:site_name" content="Sabor" />
+      content="Filter Costa Rican and world recipes by category and save the ones you love.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jacamposp.github.io/wdd231/project/recipes.html">
+    <meta property="og:image" content="https://jacamposp.github.io/wdd231/project/images/og-sabor.jpg">
+    <meta property="og:site_name" content="Sabor">
 
-    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
       href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Playfair+Display:wght@700&display=swap"
-      rel="stylesheet" />
+      rel="stylesheet">
 
-    <link rel="stylesheet" href="styles/normalize.css" />
-    <link rel="stylesheet" href="styles/small.css" />
-    <link rel="stylesheet" href="styles/larger.css" media="(min-width: 50rem)" />
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
 
     <script type="module" src="scripts/recipes.js"></script>
-  </head>
+    <script type="module" src="scripts/footer.js"></script>
+</head>
   <body>
     <header class="site-header">
       <a href="index.html" class="brand">
-        <img src="images/logo.svg" alt="" width="40" height="40" />
+        <img src="images/logo.svg" alt="" width="40" height="40">
         <span class="brand-name">Sabor</span>
       </a>
 
@@ -59,15 +60,16 @@
     </header>
 
     <main>
-      <section class="page-intro">
+      <div class="page-intro">
         <h1>Recipes</h1>
         <p>
           From Costa Rican classics to dishes around the world. Filter the list, open a recipe to see the full
           ingredients and steps, and tap the heart to save it.
         </p>
-      </section>
+      </div>
 
-      <section class="filters" aria-label="Recipe filters">
+      <section class="filters" aria-labelledby="filters-title">
+        <h2 id="filters-title" class="visually-hidden">Filter recipes</h2>
         <div class="filter-field">
           <label for="origin-filter">Origin</label>
           <select id="origin-filter">
@@ -88,7 +90,8 @@
         <p id="results-count" class="results-count" aria-live="polite"></p>
       </section>
 
-      <section aria-label="Recipe list">
+      <section aria-labelledby="list-title">
+        <h2 id="list-title" class="visually-hidden">All recipes</h2>
         <div id="recipes-grid" class="card-grid">
           <!-- Rendered by JavaScript -->
         </div>
@@ -103,7 +106,8 @@
     </main>
 
     <footer class="site-footer">
-      <p>&copy; 2026 Yoel Alberto Campos Porras · WDD 231 · Costa Rica</p>
+      <p>&copy; <span id="current-year">2026</span> Yoel Alberto Campos Porras · WDD 231 · Costa Rica</p>
+      <p>Last Modified: <span id="last-modified"></span></p>
       <ul class="footer-links">
         <li><a href="attributions.html">Attributions</a></li>
         <li><a href="https://youtu.be/0OTsJBof-dM" target="_blank" rel="noopener">Video Demonstration</a></li>

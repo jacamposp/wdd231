@@ -1,42 +1,43 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sabor | Tico &amp; World Recipes</title>
     <meta
       name="description"
-      content="Discover traditional Costa Rican dishes and international recipes, get a new recipe of the day, and save your favorites in one place." />
-    <meta name="author" content="Yoel Alberto Campos Porras" />
+      content="Discover traditional Costa Rican dishes and international recipes, get a new recipe of the day, and save your favorites in one place.">
+    <meta name="author" content="Yoel Alberto Campos Porras">
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Sabor | Tico &amp; World Recipes" />
+    <meta property="og:title" content="Sabor | Tico &amp; World Recipes">
     <meta
       property="og:description"
-      content="Traditional Costa Rican dishes and international recipes, with a daily featured recipe and your saved favorites." />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://jacamposp.github.io/wdd231/project/" />
-    <meta property="og:image" content="https://jacamposp.github.io/wdd231/project/images/og-sabor.jpg" />
-    <meta property="og:site_name" content="Sabor" />
+      content="Traditional Costa Rican dishes and international recipes, with a daily featured recipe and your saved favorites.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jacamposp.github.io/wdd231/project/">
+    <meta property="og:image" content="https://jacamposp.github.io/wdd231/project/images/og-sabor.jpg">
+    <meta property="og:site_name" content="Sabor">
 
-    <link rel="icon" href="images/favicon.svg" type="image/svg" sizes="32x32" />
+    <link rel="icon" href="images/favicon.svg" type="image/svg" sizes="32x32">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
       href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Playfair+Display:wght@700&display=swap"
-      rel="stylesheet" />
+      rel="stylesheet">
 
-    <link rel="stylesheet" href="styles/normalize.css" />
-    <link rel="stylesheet" href="styles/small.css" />
-    <link rel="stylesheet" href="styles/larger.css" media="(min-width: 50rem)" />
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
 
     <script type="module" src="scripts/home.js"></script>
-  </head>
+    <script type="module" src="scripts/footer.js"></script>
+</head>
   <body>
     <header class="site-header">
       <a href="index.html" class="brand">
-        <img src="images/logo.svg" alt="" width="40" height="40" />
+        <img src="images/logo.svg" alt="" width="40" height="40">
         <span class="brand-name">Sabor</span>
       </a>
 
@@ -59,19 +60,19 @@
     </header>
 
     <main>
-      <section class="hero">
+      <div class="hero">
         <img
           src="images/hero-gallo-pinto.webp"
           alt="A plate of gallo pinto with eggs, fried plantains, and natilla"
           width="1200"
           height="675"
-          fetchpriority="high" />
+          fetchpriority="high">
         <div class="hero-content">
           <h1>Tico &amp; World Recipes</h1>
           <p>From gallo pinto to dishes around the globe, find your next favorite meal.</p>
           <a href="recipes.html" class="button">Browse Recipes</a>
         </div>
-      </section>
+      </div>
 
       <section class="recipe-of-day" aria-labelledby="rod-title">
         <h2 id="rod-title">Recipe of the Day</h2>
@@ -88,6 +89,12 @@
         </div>
       </section>
 
+      <section class="share-cta" aria-labelledby="share-title">
+        <h2 id="share-title">Share Your Family Recipe</h2>
+        <p>Every family has a dish that tastes like home. Send us yours and help grow the Sabor collection of Tico and world recipes.</p>
+        <a href="share.html" class="button">Share a Recipe</a>
+      </section>
+
       <dialog id="recipe-modal" class="recipe-modal" aria-labelledby="modal-title">
         <button id="modal-close" class="modal-close" aria-label="Close recipe details">&times;</button>
         <div id="modal-content">
@@ -97,7 +104,8 @@
     </main>
 
     <footer class="site-footer">
-      <p>&copy; <span id="year">2026</span> Yoel Alberto Campos Porras · WDD 231 · Costa Rica</p>
+      <p>&copy; <span id="current-year">2026</span> Yoel Alberto Campos Porras · WDD 231 · Costa Rica</p>
+      <p>Last Modified: <span id="last-modified"></span></p>
       <ul class="footer-links">
         <li><a href="attributions.html">Attributions</a></li>
         <li><a href="https://youtu.be/0OTsJBof-dM" target="_blank" rel="noopener">Video Demonstration</a></li>

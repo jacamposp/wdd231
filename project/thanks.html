@@ -24,9 +24,10 @@
 
   <link rel="stylesheet" href="styles/normalize.css">
   <link rel="stylesheet" href="styles/small.css">
-  <link rel="stylesheet" href="styles/larger.css" media="(min-width: 50rem)">
+  <link rel="stylesheet" href="styles/larger.css">
 
   <script type="module" src="scripts/thanks.js"></script>
+  <script type="module" src="scripts/footer.js"></script>
 </head>
 <body>
   <header class="site-header">
@@ -49,10 +50,10 @@
   </header>
 
   <main>
-    <section class="page-intro">
+    <div class="page-intro">
       <h1 id="thanks-title">Thank you for sharing!</h1>
       <p id="thanks-message">We received your recipe. Here is a summary of what you sent us.</p>
-    </section>
+    </div>
 
     <section aria-labelledby="summary-title">
       <h2 id="summary-title">Your recipe</h2>
@@ -67,7 +68,8 @@
   </main>
 
   <footer class="site-footer">
-    <p>&copy; 2026 Yoel Alberto Campos Porras · WDD 231 · Costa Rica</p>
+    <p>&copy; <span id="current-year">2026</span> Yoel Alberto Campos Porras · WDD 231 · Costa Rica</p>
+      <p>Last Modified: <span id="last-modified"></span></p>
     <ul class="footer-links">
       <li><a href="attributions.html">Attributions</a></li>
       <li><a href="https://youtu.be/0OTsJBof-dM" target="_blank" rel="noopener">Video Demonstration</a></li>
