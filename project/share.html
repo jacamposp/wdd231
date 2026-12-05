@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Share a Recipe | Sabor</title>
+  <meta name="description" content="Share your favorite Costa Rican or international recipe with the Sabor community. Tell us the ingredients, steps, and the story behind the dish.">
+  <meta name="author" content="Yoel Alberto Campos Porras">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Share a Recipe | Sabor">
+  <meta property="og:description" content="Send us your family recipe and help grow the Sabor collection of Tico and world dishes.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jacamposp.github.io/wdd231/project/share.html">
+  <meta property="og:image" content="https://jacamposp.github.io/wdd231/project/images/og-sabor.jpg">
+  <meta property="og:site_name" content="Sabor">
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css" media="(min-width: 50rem)">
+
+  <script type="module" src="scripts/share.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="brand">
+      <img src="images/logo.svg" alt="" width="40" height="40">
+      <span class="brand-name">Sabor</span>
+    </a>
+
+    <button id="menu-button" class="menu-button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+      <span class="hamburger" aria-hidden="true"></span>
+    </button>
+
+    <nav id="main-nav" class="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recipes.html">Recipes</a></li>
+        <li><a href="share.html" class="active" aria-current="page">Share a Recipe</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <h1>Share a Recipe</h1>
+      <p>Have a dish your family has made for generations? Send it to us. Fields marked with <span aria-hidden="true">*</span><span class="visually-hidden">an asterisk</span> are required.</p>
+    </section>
+
+    <section aria-label="Recipe form">
+      <form class="recipe-form" action="thanks.html" method="get">
+        <fieldset>
+          <legend>About you</legend>
+
+          <div class="form-field">
+            <label for="cook-name">Your name <span aria-hidden="true">*</span></label>
+            <input type="text" id="cook-name" name="cookName" autocomplete="name" required
+                   minlength="2" pattern="[A-Za-zÀ-ÿ\s'\-]{2,}" title="Letters, spaces, hyphens, or apostrophes only.">
+          </div>
+
+          <div class="form-field">
+            <label for="email">Email <span aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your recipe</legend>
+
+          <div class="form-field">
+            <label for="recipe-name">Recipe name <span aria-hidden="true">*</span></label>
+            <input type="text" id="recipe-name" name="recipeName" required minlength="3" maxlength="60">
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="origin">Origin <span aria-hidden="true">*</span></label>
+              <select id="origin" name="origin" required>
+                <option value="">Choose one</option>
+                <option value="Costa Rica">Costa Rica</option>
+                <option value="International">International</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="category">Category <span aria-hidden="true">*</span></label>
+              <select id="category" name="category" required>
+                <option value="">Choose one</option>
+                <option value="Breakfast">Breakfast</option>
+                <option value="Beef">Beef</option>
+                <option value="Chicken">Chicken</option>
+                <option value="Pork">Pork</option>
+                <option value="Seafood">Seafood</option>
+                <option value="Vegetarian">Vegetarian</option>
+                <option value="Side">Side</option>
+                <option value="Dessert">Dessert</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="prep-time">Prep time (minutes) <span aria-hidden="true">*</span></label>
+              <input type="number" id="prep-time" name="prepTime" min="5" max="600" step="5" required>
+            </div>
+
+            <div class="form-field">
+              <label for="servings">Servings <span aria-hidden="true">*</span></label>
+              <input type="number" id="servings" name="servings" min="1" max="20" required>
+            </div>
+          </div>
+
+          <div class="form-field form-check">
+            <input type="checkbox" id="vegetarian" name="vegetarian" value="yes">
+            <label for="vegetarian">This recipe is vegetarian</label>
+          </div>
+
+          <div class="form-field">
+            <label for="ingredients">Ingredients <span aria-hidden="true">*</span></label>
+            <textarea id="ingredients" name="ingredients" rows="5" required minlength="10"
+                      aria-describedby="ingredients-hint"></textarea>
+            <p id="ingredients-hint" class="form-hint">One ingredient per line, with amounts.</p>
+          </div>
+
+          <div class="form-field">
+            <label for="instructions">Instructions <span aria-hidden="true">*</span></label>
+            <textarea id="instructions" name="instructions" rows="6" required minlength="20"></textarea>
+          </div>
+
+          <div class="form-field">
+            <label for="story">The story behind it (optional)</label>
+            <textarea id="story" name="story" rows="3" maxlength="300"></textarea>
+          </div>
+        </fieldset>
+
+        <input type="hidden" id="timestamp" name="timestamp">
+
+        <button type="submit" class="button">Send Recipe</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Yoel Alberto Campos Porras · WDD 231 · Costa Rica</p>
+    <ul class="footer-links">
+      <li><a href="attributions.html">Attributions</a></li>
+      <li><a href="https://youtu.be/YOUR_VIDEO_ID" target="_blank" rel="noopener">Video Demonstration</a></li>
+    </ul>
+  </footer>
+</body>
+</html>

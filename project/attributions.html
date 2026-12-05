@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Attributions | Sabor</title>
+  <meta name="description" content="Credits for the data, images, fonts, and resources used on Sabor – Tico &amp; World Recipes.">
+  <meta name="author" content="Yoel Alberto Campos Porras">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Attributions | Sabor">
+  <meta property="og:description" content="Credits for the data, images, and fonts used on Sabor.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jacamposp.github.io/wdd231/project/attributions.html">
+  <meta property="og:image" content="https://jacamposp.github.io/wdd231/project/images/og-sabor.jpg">
+  <meta property="og:site_name" content="Sabor">
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css" media="(min-width: 50rem)">
+
+  <script type="module">
+    import { initNav } from './scripts/nav.js';
+    initNav();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="brand">
+      <img src="images/logo.svg" alt="" width="40" height="40">
+      <span class="brand-name">Sabor</span>
+    </a>
+
+    <button id="menu-button" class="menu-button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+      <span class="hamburger" aria-hidden="true"></span>
+    </button>
+
+    <nav id="main-nav" class="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recipes.html">Recipes</a></li>
+        <li><a href="share.html">Share a Recipe</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <h1>Attributions</h1>
+      <p>Sabor uses the following data, images, and resources. Thank you to their creators.</p>
+    </section>
+
+    <section>
+      <h2>Data</h2>
+      <ul>
+        <li>International recipes, photos, ingredients, and instructions: <a href="https://www.themealdb.com/" target="_blank" rel="noopener">TheMealDB</a> (free public API).</li>
+        <li>Costa Rican recipes: written by Yoel Alberto Campos Porras for this project.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Images</h2>
+      <ul>
+        <li>Costa Rican dish photos (home page hero, Gallo Pinto, Casado con Pollo, Olla de Carne, Chifrijo, Arroz con Pollo, Sopa Negra, Patacones, and Arroz con Leche): <a href="https://unsplash.com/" target="_blank" rel="noopener">Unsplash</a>. Images were resized and cropped for this project.</li>
+        <li>International recipe photos: <a href="https://www.themealdb.com/" target="_blank" rel="noopener">TheMealDB</a>.</li>
+        <li>Logo, favicon, and social sharing image: original designs created for this project.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Fonts and Tools</h2>
+      <ul>
+        <li><a href="https://fonts.google.com/specimen/Playfair+Display" target="_blank" rel="noopener">Playfair Display</a> and <a href="https://fonts.google.com/specimen/Nunito" target="_blank" rel="noopener">Nunito</a> from Google Fonts (SIL Open Font License).</li>
+        <li><a href="https://necolas.github.io/normalize.css/" target="_blank" rel="noopener">normalize.css</a> by Nicolas Gallagher (MIT License).</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Yoel Alberto Campos Porras · WDD 231 · Costa Rica</p>
+    <ul class="footer-links">
+      <li><a href="attributions.html">Attributions</a></li>
+      <li><a href="https://youtu.be/YOUR_VIDEO_ID" target="_blank" rel="noopener">Video Demonstration</a></li>
+    </ul>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Browse Recipes | Sabor</title>
+    <meta
+      name="description"
+      content="Browse Costa Rican and international recipes. Filter by category or origin, view ingredients and instructions, and save your favorites." />
+    <meta name="author" content="Yoel Alberto Campos Porras" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Browse Recipes | Sabor" />
+    <meta
+      property="og:description"
+      content="Filter Costa Rican and world recipes by category and save the ones you love." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://jacamposp.github.io/wdd231/project/recipes.html" />
+    <meta property="og:image" content="https://jacamposp.github.io/wdd231/project/images/og-sabor.jpg" />
+    <meta property="og:site_name" content="Sabor" />
+
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Playfair+Display:wght@700&display=swap"
+      rel="stylesheet" />
+
+    <link rel="stylesheet" href="styles/normalize.css" />
+    <link rel="stylesheet" href="styles/small.css" />
+    <link rel="stylesheet" href="styles/larger.css" media="(min-width: 50rem)" />
+
+    <script type="module" src="scripts/recipes.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="index.html" class="brand">
+        <img src="images/logo.svg" alt="" width="40" height="40" />
+        <span class="brand-name">Sabor</span>
+      </a>
+
+      <button
+        id="menu-button"
+        class="menu-button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="main-nav">
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="recipes.html" class="active" aria-current="page">Recipes</a></li>
+          <li><a href="share.html">Share a Recipe</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-intro">
+        <h1>Recipes</h1>
+        <p>
+          From Costa Rican classics to dishes around the world. Filter the list, open a recipe to see the full
+          ingredients and steps, and tap the heart to save it.
+        </p>
+      </section>
+
+      <section class="filters" aria-label="Recipe filters">
+        <div class="filter-field">
+          <label for="origin-filter">Origin</label>
+          <select id="origin-filter">
+            <option value="all">All recipes</option>
+            <option value="tico">Costa Rican</option>
+            <option value="world">International</option>
+          </select>
+        </div>
+
+        <div class="filter-field">
+          <label for="category-filter">Category</label>
+          <select id="category-filter">
+            <option value="all">All categories</option>
+            <!-- Options added by JavaScript -->
+          </select>
+        </div>
+
+        <p id="results-count" class="results-count" aria-live="polite"></p>
+      </section>
+
+      <section aria-label="Recipe list">
+        <div id="recipes-grid" class="card-grid">
+          <!-- Rendered by JavaScript -->
+        </div>
+      </section>
+
+      <dialog id="recipe-modal" class="recipe-modal" aria-labelledby="modal-title">
+        <button id="modal-close" class="modal-close" aria-label="Close recipe details">&times;</button>
+        <div id="modal-content">
+          <!-- Rendered by JavaScript -->
+        </div>
+      </dialog>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Yoel Alberto Campos Porras · WDD 231 · Costa Rica</p>
+      <ul class="footer-links">
+        <li><a href="attributions.html">Attributions</a></li>
+        <li><a href="https://youtu.be/YOUR_VIDEO_ID" target="_blank" rel="noopener">Video Demonstration</a></li>
+      </ul>
+    </footer>
+  </body>
+</html>

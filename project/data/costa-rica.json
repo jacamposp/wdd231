@@ -1,0 +1,243 @@
+[
+  {
+    "id": "cr-01",
+    "name": "Gallo Pinto",
+    "category": "Breakfast",
+    "origin": "Costa Rica",
+    "vegetarian": true,
+    "prepTime": 25,
+    "servings": 4,
+    "image": "images/recipes/gallo-pinto.webp",
+    "description": "Costa Rica's national breakfast: day-old rice and black beans fried together with onion, sweet pepper, cilantro, and Salsa Lizano.",
+    "ingredients": [
+      "3 cups cooked white rice (day-old)",
+      "2 cups cooked black beans with some of their broth",
+      "1 small onion, finely chopped",
+      "1/2 red sweet pepper, finely chopped",
+      "2 cloves garlic, minced",
+      "1/4 cup fresh cilantro, chopped",
+      "3 tbsp Salsa Lizano",
+      "2 tbsp vegetable oil",
+      "Salt to taste"
+    ],
+    "instructions": [
+      "Heat the oil in a large pan over medium heat and sauté the onion, sweet pepper, and garlic until soft.",
+      "Add the black beans with about 1/2 cup of their broth and simmer for 2 minutes.",
+      "Stir in the Salsa Lizano.",
+      "Add the rice and fold gently until it is evenly colored by the beans.",
+      "Cook for 5 minutes, stirring occasionally, then add the cilantro and salt.",
+      "Serve with eggs, fried sweet plantain, natilla, or corn tortillas."
+    ]
+  },
+  {
+    "id": "cr-02",
+    "name": "Casado con Pollo",
+    "category": "Chicken",
+    "origin": "Costa Rica",
+    "vegetarian": false,
+    "prepTime": 50,
+    "servings": 4,
+    "image": "images/recipes/casado.webp",
+    "description": "The classic Costa Rican lunch plate: rice, black beans, salad, fried sweet plantain, and seasoned chicken.",
+    "ingredients": [
+      "4 chicken breasts or thighs",
+      "2 cloves garlic, minced",
+      "2 tbsp Salsa Lizano",
+      "2 cups cooked white rice",
+      "2 cups cooked black beans",
+      "2 ripe plantains, sliced diagonally",
+      "2 cups shredded cabbage",
+      "2 tomatoes, diced",
+      "1 lime",
+      "3 tbsp vegetable oil",
+      "Salt and pepper to taste"
+    ],
+    "instructions": [
+      "Season the chicken with garlic, Salsa Lizano, salt, and pepper, and let it rest for 15 minutes.",
+      "Cook the chicken in a pan with 1 tbsp of oil over medium heat for 6 to 7 minutes per side, until cooked through.",
+      "Fry the plantain slices in the remaining oil until golden and caramelized.",
+      "Mix the cabbage and tomato with lime juice and a pinch of salt.",
+      "Heat the rice and beans.",
+      "Serve everything together on one plate."
+    ]
+  },
+  {
+    "id": "cr-03",
+    "name": "Olla de Carne",
+    "category": "Beef",
+    "origin": "Costa Rica",
+    "vegetarian": false,
+    "prepTime": 150,
+    "servings": 6,
+    "image": "images/recipes/olla-de-carne.webp",
+    "description": "A hearty beef and vegetable soup with corn, yuca, chayote, and plantain, traditionally served with white rice.",
+    "ingredients": [
+      "1 kg beef shank or brisket, cut in large pieces",
+      "1 onion, quartered",
+      "4 cloves garlic",
+      "2 ears of corn, cut in thirds",
+      "2 green plantains, cut in chunks",
+      "300 g yuca, peeled and cut in chunks",
+      "2 chayotes, peeled and quartered",
+      "2 carrots, cut in chunks",
+      "2 potatoes, peeled and halved",
+      "1/4 cup fresh cilantro",
+      "Salt to taste"
+    ],
+    "instructions": [
+      "Place the beef, onion, and garlic in a large pot, cover with water, and bring to a boil.",
+      "Skim off the foam, lower the heat, and simmer for about 1 1/2 hours, until the beef is tender.",
+      "Add the corn, plantain, and yuca and cook for 15 minutes.",
+      "Add the chayote, carrots, and potatoes and cook for 15 more minutes, until all the vegetables are soft.",
+      "Season with salt and stir in the cilantro.",
+      "Serve hot with white rice on the side."
+    ]
+  },
+  {
+    "id": "cr-04",
+    "name": "Chifrijo",
+    "category": "Pork",
+    "origin": "Costa Rica",
+    "vegetarian": false,
+    "prepTime": 40,
+    "servings": 4,
+    "image": "images/recipes/chifrijo.webp",
+    "description": "A popular bar dish layered with rice, beans, crispy pork, and fresh pico de gallo, served with tortilla chips.",
+    "ingredients": [
+      "500 g pork belly, cut in small cubes",
+      "2 cups cooked white rice",
+      "2 cups cooked red or black beans",
+      "2 tomatoes, finely diced",
+      "1/2 onion, finely diced",
+      "1/4 cup fresh cilantro, chopped",
+      "2 limes",
+      "1 avocado, sliced",
+      "Tortilla chips",
+      "Salt to taste"
+    ],
+    "instructions": [
+      "Season the pork with salt and fry it in its own fat over medium heat for 20 to 25 minutes, until crispy.",
+      "Mix the tomato, onion, and cilantro with the juice of one lime and a pinch of salt to make the pico de gallo.",
+      "Heat the rice and beans.",
+      "In each bowl, layer the rice, then the beans, then the crispy pork.",
+      "Top with pico de gallo and avocado.",
+      "Serve with tortilla chips and lime wedges."
+    ]
+  },
+  {
+    "id": "cr-05",
+    "name": "Arroz con Pollo",
+    "category": "Chicken",
+    "origin": "Costa Rica",
+    "vegetarian": false,
+    "prepTime": 55,
+    "servings": 6,
+    "image": "images/recipes/arroz-con-pollo.webp",
+    "description": "A festive one-pot rice with shredded chicken and vegetables, a staple at Costa Rican family gatherings.",
+    "ingredients": [
+      "500 g chicken breast",
+      "2 cups long-grain white rice",
+      "1 onion, finely chopped",
+      "1 red sweet pepper, finely chopped",
+      "2 cloves garlic, minced",
+      "1 cup mixed vegetables (carrot, peas, green beans)",
+      "1 tsp achiote paste",
+      "2 tbsp Salsa Lizano",
+      "1/4 cup fresh cilantro, chopped",
+      "2 tbsp vegetable oil",
+      "Salt to taste"
+    ],
+    "instructions": [
+      "Boil the chicken in salted water for 20 minutes, then shred it and keep 3 1/2 cups of the broth.",
+      "Sauté the onion, sweet pepper, and garlic in the oil until soft.",
+      "Add the rice and achiote and stir for 2 minutes so the rice is coated.",
+      "Pour in the broth, add salt, and bring to a boil, then cover and cook over low heat for 15 minutes.",
+      "Fold in the shredded chicken, mixed vegetables, and Salsa Lizano and cook covered for 5 more minutes.",
+      "Finish with cilantro and serve with potato chips and salad."
+    ]
+  },
+  {
+    "id": "cr-06",
+    "name": "Sopa Negra",
+    "category": "Vegetarian",
+    "origin": "Costa Rica",
+    "vegetarian": true,
+    "prepTime": 30,
+    "servings": 4,
+    "image": "images/recipes/sopa-negra.webp",
+    "description": "A comforting black bean soup with onion, sweet pepper, and cilantro, served with a hard-boiled egg.",
+    "ingredients": [
+      "4 cups cooked black beans with their broth",
+      "1 onion, finely chopped",
+      "1/2 red sweet pepper, finely chopped",
+      "2 cloves garlic, minced",
+      "1 celery stalk, finely chopped",
+      "1/4 cup fresh cilantro, chopped",
+      "4 eggs, hard-boiled",
+      "1 tbsp vegetable oil",
+      "Salt to taste"
+    ],
+    "instructions": [
+      "Sauté the onion, sweet pepper, garlic, and celery in the oil until soft.",
+      "Add the beans with their broth and 1 cup of water, and bring to a boil.",
+      "Lower the heat and simmer for 15 minutes.",
+      "Blend half of the soup and return it to the pot to thicken it.",
+      "Season with salt and stir in the cilantro.",
+      "Serve each bowl with a halved hard-boiled egg."
+    ]
+  },
+  {
+    "id": "cr-07",
+    "name": "Patacones",
+    "category": "Side",
+    "origin": "Costa Rica",
+    "vegetarian": true,
+    "prepTime": 20,
+    "servings": 4,
+    "image": "images/recipes/patacones.webp",
+    "description": "Twice-fried green plantain slices, crispy outside and soft inside, served with refried beans or guacamole.",
+    "ingredients": [
+      "3 green plantains",
+      "Vegetable oil for frying",
+      "Salt to taste",
+      "1 cup refried black beans or guacamole for serving"
+    ],
+    "instructions": [
+      "Peel the plantains and cut them into slices about 3 cm thick.",
+      "Fry the slices in hot oil for 3 to 4 minutes, until lightly golden.",
+      "Remove them and flatten each slice with a plate or a tostonera.",
+      "Fry them again for 2 to 3 minutes, until crispy.",
+      "Drain on paper towels and sprinkle with salt.",
+      "Serve with refried beans or guacamole."
+    ]
+  },
+  {
+    "id": "cr-08",
+    "name": "Arroz con Leche",
+    "category": "Dessert",
+    "origin": "Costa Rica",
+    "vegetarian": true,
+    "prepTime": 45,
+    "servings": 6,
+    "image": "images/recipes/arroz-con-leche.webp",
+    "description": "A creamy rice pudding with cinnamon, cloves, and raisins, enjoyed warm or cold.",
+    "ingredients": [
+      "1 cup white rice",
+      "2 cups water",
+      "4 cups whole milk",
+      "1 can (397 g) sweetened condensed milk",
+      "2 cinnamon sticks",
+      "4 whole cloves",
+      "1/2 cup raisins",
+      "1 tsp vanilla extract",
+      "Ground cinnamon for serving"
+    ],
+    "instructions": [
+      "Cook the rice in the water with the cinnamon sticks and cloves until the water is absorbed.",
+      "Add the milk and simmer over low heat for 20 minutes, stirring often.",
+      "Stir in the condensed milk and raisins and cook for 10 more minutes, until creamy.",
+      "Remove the cinnamon sticks and cloves, and stir in the vanilla.",
+      "Serve warm or chilled, sprinkled with ground cinnamon."
+    ]
+  }
+]

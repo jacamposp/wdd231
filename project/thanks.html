@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thank You for Sharing | Sabor</title>
+  <meta name="description" content="Thank you for sharing your recipe with Sabor. Review the details you sent us.">
+  <meta name="author" content="Yoel Alberto Campos Porras">
+  <meta name="robots" content="noindex">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Thank You for Sharing | Sabor">
+  <meta property="og:description" content="Your recipe was received by Sabor – Tico &amp; World Recipes.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jacamposp.github.io/wdd231/project/thanks.html">
+  <meta property="og:image" content="https://jacamposp.github.io/wdd231/project/images/og-sabor.jpg">
+  <meta property="og:site_name" content="Sabor">
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css" media="(min-width: 50rem)">
+
+  <script type="module" src="scripts/thanks.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="brand">
+      <img src="images/logo.svg" alt="" width="40" height="40">
+      <span class="brand-name">Sabor</span>
+    </a>
+
+    <button id="menu-button" class="menu-button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+      <span class="hamburger" aria-hidden="true"></span>
+    </button>
+
+    <nav id="main-nav" class="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recipes.html">Recipes</a></li>
+        <li><a href="share.html">Share a Recipe</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <h1 id="thanks-title">Thank you for sharing!</h1>
+      <p id="thanks-message">We received your recipe. Here is a summary of what you sent us.</p>
+    </section>
+
+    <section aria-labelledby="summary-title">
+      <h2 id="summary-title">Your recipe</h2>
+      <dl id="submission-summary" class="submission-summary">
+        <!-- Rendered by JavaScript -->
+      </dl>
+      <p>
+        <a href="recipes.html" class="button">Browse Recipes</a>
+        <a href="share.html" class="text-link">Share another recipe</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Yoel Alberto Campos Porras · WDD 231 · Costa Rica</p>
+    <ul class="footer-links">
+      <li><a href="attributions.html">Attributions</a></li>
+      <li><a href="https://youtu.be/YOUR_VIDEO_ID" target="_blank" rel="noopener">Video Demonstration</a></li>
+    </ul>
+  </footer>
+</body>
+</html>
